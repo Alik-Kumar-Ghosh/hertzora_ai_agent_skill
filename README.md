@@ -14,11 +14,7 @@ AI agent skill that turns song ideas, moods, ragas, or real songs into playable 
 
 ## Installation
 
-Copy this folder into `~/.opencode/skills/` (the installed copy lives at `~/.opencode/skills/hertzora_ai_agent_skill/`). After editing, re-sync the installed copy from this repo:
-
-```
-Copy-Item -Recurse "D:\code\Hertzora\hertzora_skill\hertzora_ai_agent_skill\*" "$env:USERPROFILE\.opencode\skills\hertzora_ai_agent_skill\"
-```
+Copy this folder into `~/.opencode/skills/` (the installed copy lives at `~/.opencode/skills/hertzora_ai_agent_skill/`).
 
 ## Usage
 
