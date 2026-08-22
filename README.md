@@ -27,6 +27,8 @@ Output format:
 [Plain text notation here]
 
 URL: https://www.hertzora.in/{instrument}?{Base64_Encoded_Notation}&autoplay=true
+
+Example: https://www.hertzora.in/harmonium?RSBFNDUgVQpVIDggOCBVIDggOCBVIDggOCBVIDggOCBVIDg4OCgzWCkKOCA5IDkgOCA5IDkgOCA5IDkgOCA5IDkgOCA5IDkgOS1QIDk4VSgyeCkKODkgOSBQIFAgUCBQLVAtUCA5IDk4IFVVClkgNTUgOCBVOQo9XD1QUApQUCA9IFAgOTkoMngpCjk5IFAgOSA4OAo4OCA5OCBV&autoplay=true
 ```
 
 ## Quality Rules (enforced)
