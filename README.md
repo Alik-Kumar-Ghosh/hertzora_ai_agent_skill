@@ -14,7 +14,13 @@ AI agent skill that turns song ideas, moods, ragas, or real songs into playable 
 
 ## Installation
 
-Copy this folder into `~/.opencode/skills/` (the installed copy lives at `~/.opencode/skills/hertzora_ai_agent_skill/`).
+Install from GitHub with the Skills CLI:
+
+```bash
+npx skills add Alik-Kumar-Ghosh/hertzora_ai_agent_skill
+```
+
+Follow the prompts to choose the AI coding agents where you want the skill installed. Alternatively, for OpenCode, copy this folder into `~/.opencode/skills/` (the installed copy lives at `~/.opencode/skills/hertzora_ai_agent_skill/`).
 
 ## Usage
 
@@ -28,8 +34,8 @@ Output format:
 
 URL: https://www.hertzora.in/{instrument}?{Base64_Encoded_Notation}&autoplay=true
 
-Example: https://www.hertzora.in/harmonium?RSBFNDUgVQpVIDggOCBVIDggOCBVIDggOCBVIDggOCBVIDg4OCgzWCkKOCA5IDkgOCA5IDkgOCA5IDkgOCA5IDkgOCA5IDkgOS1QIDk4VSgyeCkKODkgOSBQIFAgUCBQLVAtUCA5IDk4IFVVClkgNTUgOCBVOQo9XD1QUApQUCA9IFAgOTkoMngpCjk5IFAgOSA4OAo4OCA5OCBV&autoplay=true
 ```
+<a> https://www.hertzora.in/harmonium?RSBFNDUgVQpVIDggOCBVIDggOCBVIDggOCBVIDggOCBVIDg4OCgzWCkKOCA5IDkgOCA5IDkgOCA5IDkgOCA5IDkgOCA5IDkgOS1QIDk4VSgyeCkKODkgOSBQIFAgUCBQLVAtUCA5IDk4IFVVClkgNTUgOCBVOQo9XD1QUApQUCA9IFAgOTkoMngpCjk5IFAgOSA4OAo4OCA5OCBV&autoplay=true </a>
 
 ## Quality Rules (enforced)
 
